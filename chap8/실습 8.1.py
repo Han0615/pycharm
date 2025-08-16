@@ -1,0 +1,5 @@
+statement = input("문장 입력 : ")
+sword = input("찾고자 하는 단어 : ")
+rword = input("바꾸고자 하는 단어 : ")
+statement = statement.replace(sword,rword)
+print(statement)

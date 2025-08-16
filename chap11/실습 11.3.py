@@ -1,0 +1,21 @@
+f = open("c:\\Temp\\test.txt","w")
+print(f.tell())     # tell() -> 현재 파일 포인터 위치 반환
+ival = 135; f.write(str(ival))
+print(f.tell())
+rval = 135.67; f.write(str(rval))
+print(f.tell())
+cval = "123"; f.write(cval)
+f.close()
+
+
+f = open("c:\\Temp\\test.txt","r")
+f.seek(9,0)
+cval = f.read()
+print(cval)
+f.seek(3,0)
+rval = float(f.read(6))
+print(rval)
+f.seek(0,0)
+ival = int(f.read(3))
+print(ival)
+f.close()
